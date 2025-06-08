@@ -1,0 +1,14 @@
+edition = "2021"
+max_width = 100
+tab_spaces = 4
+newline_style = "Unix"
+use_small_heuristics = "Default"
+imports_granularity = "Crate"
+group_imports = "StdExternalCrate"
+reorder_imports = true
+reorder_modules = true
+remove_nested_parens = true
+format_strings = true
+wrap_comments = false
+comment_width = 100
+normalize_comments = true
